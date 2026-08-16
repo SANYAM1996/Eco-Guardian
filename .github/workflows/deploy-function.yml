@@ -26,6 +26,9 @@ jobs:
         run: |
           pip install -r requirements.txt
 
+      - name: Install Azure Functions Core Tools
+        run: npm install -g azure-functions-core-tools@4 --unsafe-perm true
+
       - name: Login to Azure
         uses: azure/login@v2
         with:
@@ -38,3 +41,4 @@ jobs:
         with:
           app-name: ecoguardian-simulator-fn
           package: .
+          scm-do-build-during-deployment: true
