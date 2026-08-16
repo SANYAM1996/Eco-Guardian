@@ -1,0 +1,26 @@
+# Azure Functions local settings
+local.settings.json
+
+# Python
+__pycache__/
+*.pyc
+.python_packages/
+.venv/
+venv/
+
+# Azurite local storage
+__blobstorage__/
+__queuestorage__/
+__azurite_db_*.json
+AzuriteConfig
+
+# Environment / secrets
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

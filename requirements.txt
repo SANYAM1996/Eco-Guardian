@@ -1,0 +1,7 @@
+pandas
+numpy
+azure-eventhub
+python-dotenv
+azure-functions
+azure-eventhub
+azure-identity
